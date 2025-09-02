@@ -1,0 +1,175 @@
+/* Fonte base */
+body {
+  font-family: 'Poppins', sans-serif;
+  color: #000000;
+  background-color: #F7F7F7; /* branco gelo neutro */
+  scroll-behavior: smooth;
+}
+
+h1, h2, h3, h4, h5 {
+  font-family: 'Montserrat', sans-serif;
+  color: #000000;
+}
+
+.slogan {
+  font-family: 'Roboto Slab', serif;
+  color: #E91E63; /* magenta vibrante */
+  font-weight: 700;
+}
+
+/* NAVBAR */
+.navbar {
+  background-color: #000000;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+.navbar-brand, .nav-link {
+  color: #FFFFFF !important;
+}
+.nav-link:hover {
+  color: #00BCD4 !important; /* azul ciano */
+}
+
+/* SEÇÃO INÍCIO */
+#inicio {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #F7F7F7, #E0F7FA); /* cinza claro com azul bebê */
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 0 15px;
+}
+#inicio .btn-primary {
+  background-color: #00BCD4;
+  border: none;
+  color: white;
+}
+#inicio .btn-primary:hover {
+  background-color: #0097A7;
+}
+
+/*COMEÇO DA ANIMAÇÃO*/
+/* Estados iniciais dos elementos que vão animar */
+.slide-left {
+  opacity: 0;
+  transform: translateX(-200px);
+  transition: all 1.5s ease-out;
+}
+
+.slide-right {
+  opacity: 0;
+  transform: translateX(200px);
+  transition: all 1.5s ease-out;
+}
+
+/* Estado ativo: elementos já na posição normal e visíveis */
+.slide-left.active,
+.slide-right.active {
+  opacity: 1;
+  transform: translateX(0);
+}
+/* FIM DA ANIMAÇÃO*/
+
+/* GERAL DAS SEÇÕES */
+section {
+  padding: 60px 15px;
+}
+#sobre, #servicos, #portfolio, #equipe, #contato {
+  background-color: #FFFFFF;
+}
+
+#sobre p{
+  border: 2px solid #4A90E2;      /* borda azul */
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);  /* sombra leve */
+  padding: 1.5rem;                /* espaço interno */
+  border-radius: 0.5rem;          /* cantos arredondados */
+  background-color: #f8f9fa;      /* fundo claro */
+  max-width: 800px;               /* largura máxima */
+  margin-left: auto;              /* centraliza horizontalmente */
+  margin-right: auto;
+  font-size: 20px;                /* aumenta o tamanho da eltra pra encher linguiça*/
+}
+
+
+#portfolioCarousel .carousel-item img {
+  height: 500px;           /* altura fixa */
+  object-fit: cover;       /* recorte sem deformar */
+  width: auto;             /* mantém proporção */
+  max-width: 100%;         /* nunca ultrapassa a largura */
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* CARDS DE SERVIÇOS */
+.card {
+  border: none;
+  background-color: #FFFFFF;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease;
+}
+.card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+.card svg {
+  fill: #CDDC39; /* verde-limão */
+}
+
+/* BOTÕES */
+.btn-primary {
+  background-color: #00BCD4;
+  border: none;
+  color: white;
+}
+.btn-primary:hover {
+  background-color: #0097A7;
+}
+.btn-secondary {
+  background-color: #E91E63;
+  color: white;
+  border: none;
+}
+.btn-secondary:hover {
+  background-color: #C2185B;
+}
+
+/* EQUIPE */
+.equipe-foto {
+  border: 4px solid #E91E63; /* magenta */
+  border-radius: 50%;
+  width: 150px;
+  height: 150px;
+  object-fit: cover;
+  margin-bottom: 15px;
+}
+#equipe h5 {
+  color: #00BCD4;
+}
+
+/* FORMULÁRIO DE CONTATO */
+#contato input,
+#contato textarea {
+  border: 1px solid #BDBDBD;
+}
+#contato input:focus,
+#contato textarea:focus {
+  border-color: #00BCD4;
+  box-shadow: 0 0 0 0.2rem rgba(0, 188, 212, 0.25);
+}
+
+/* RODAPÉ */
+footer {
+  background-color: #000000;
+  color: #FFFFFF;
+  padding: 20px 15px;
+  text-align: center;
+}
+footer a {
+  color: #00BCD4;
+  text-decoration: none;
+}
+footer a:hover {
+  color: #CDDC39;
+}
